@@ -2,9 +2,9 @@ spring:
   application:
     name: ecar-service
   datasource:
-    url: jdbc:postgresql://localhost:5432/ecardb # postgres sql url
-    username: postgres # postgres username
-    password: postgres # postgres password
+    url: jdbc:postgresql://localhost:5432/ecardb
+    username: YOUR_DB_USERNAME
+    password: YOUR_DB_PASSWORD # postgres password
     # config thread-pool
     type: com.zaxxer.hikari.HikariDataSource
     hikari:
@@ -33,16 +33,16 @@ spring:
       client:
         registration:
           google:
-            client-id: 945115052613-hu47pope4oc2gn1djuv1srm4ju3rt3bv.apps.googleusercontent.com
-            client-secret: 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
+            client-id: YOUR_GOOGLE_CLIENT_ID
+            client-secret: YOUR_GOOGLE_CLIENT_SECRET
             scope: openid, profile, email
 
   # Cấu hình gửi mail
   mail:
     host: smtp.gmail.com
     port: 587
-    username: lengochan090105@gmail.com
-    password: pliv pahe tyid jrpz # app password
+    username: YOUR_EMAIL
+    password: YOUR_EMAIL_APP_PASSWORD # app password
     properties:
       mail:
         smtp:
@@ -52,8 +52,8 @@ spring:
 paypal:
   successUrl: http://localhost:4200/paypal/success
   cancelUrl: http://localhost:4200/paypal/cancel
-  client-id: Ad0ve8-46Llve89fGR4aUhk-4F86DEWWAcZl_73J-vVQxCImtbx7lkmoV65SoigNv_C0G67dSIDMpomG
-  client-secret: EEc9slx2Rcw5Fv3karcYq71p0dYlPQqT6gIGuzncthK-j-tZSPj1Vdl4UphiRqT3gk-WWGK-ATlCGMEy
+  client-id: YOUR_PAYPAL_CLIENT_ID
+  client-secret: YOUR_PAYPAL_CLIENT_SECRET
   mode: sandbox
 
 server:
